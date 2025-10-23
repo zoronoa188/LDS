@@ -1,0 +1,11 @@
+C:\Users\PC602\Downloads\LuongDucSang\2312735_LuongDucSang_Lab4\2312735_LuongDucSang_Lab4\bin\Debug\2312735_LuongDucSang_Lab4.exe.config
+C:\Users\PC602\Downloads\LuongDucSang\2312735_LuongDucSang_Lab4\2312735_LuongDucSang_Lab4\bin\Debug\2312735_LuongDucSang_Lab4.exe
+C:\Users\PC602\Downloads\LuongDucSang\2312735_LuongDucSang_Lab4\2312735_LuongDucSang_Lab4\bin\Debug\2312735_LuongDucSang_Lab4.pdb
+C:\Users\PC602\Downloads\LuongDucSang\2312735_LuongDucSang_Lab4\2312735_LuongDucSang_Lab4\obj\Debug\2312735_LuongDucSang_Lab4.csproj.AssemblyReference.cache
+C:\Users\PC602\Downloads\LuongDucSang\2312735_LuongDucSang_Lab4\2312735_LuongDucSang_Lab4\obj\Debug\_2312735_LuongDucSang_Lab4.Form1.resources
+C:\Users\PC602\Downloads\LuongDucSang\2312735_LuongDucSang_Lab4\2312735_LuongDucSang_Lab4\obj\Debug\_2312735_LuongDucSang_Lab4.Properties.Resources.resources
+C:\Users\PC602\Downloads\LuongDucSang\2312735_LuongDucSang_Lab4\2312735_LuongDucSang_Lab4\obj\Debug\2312735_LuongDucSang_Lab4.csproj.GenerateResource.cache
+C:\Users\PC602\Downloads\LuongDucSang\2312735_LuongDucSang_Lab4\2312735_LuongDucSang_Lab4\obj\Debug\2312735_LuongDucSang_Lab4.csproj.CoreCompileInputs.cache
+C:\Users\PC602\Downloads\LuongDucSang\2312735_LuongDucSang_Lab4\2312735_LuongDucSang_Lab4\obj\Debug\2312735_LuongDucSang_Lab4.exe
+C:\Users\PC602\Downloads\LuongDucSang\2312735_LuongDucSang_Lab4\2312735_LuongDucSang_Lab4\obj\Debug\2312735_LuongDucSang_Lab4.pdb
+C:\Users\PC602\Downloads\LuongDucSang\2312735_LuongDucSang_Lab4\2312735_LuongDucSang_Lab4\obj\Debug\_2312735_LuongDucSang_Lab4.FoodForm.resources
